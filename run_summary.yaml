@@ -53,37 +53,37 @@ dependency_versions:
 results:
   aura-di.configured.transient:
     f06:
-      average: 0.0012899160385132
-      minimum: 0.00083303451538086
-      maximum: 0.0020208358764648
+      average: 0.0013234853744507
+      minimum: 0.00090789794921875
+      maximum: 0.0018131732940674
     f06_startup:
-      average: 0.0019625186920166
-      minimum: 0.0013668537139893
-      maximum: 0.0037729740142822
+      average: 0.0016364336013794
+      minimum: 0.0013468265533447
+      maximum: 0.0026340484619141
     fin06:
-      average: 0.0016146421432495
-      minimum: 0.0015461444854736
-      maximum: 0.0017640590667725
+      average: 0.0010483980178833
+      minimum: 0.00078082084655762
+      maximum: 0.0013930797576904
     fin06_startup:
-      average: 0.0018145561218262
-      minimum: 0.0013349056243896
-      maximum: 0.0032978057861328
+      average: 0.0010545969009399
+      minimum: 0.0008089542388916
+      maximum: 0.0019619464874268
     p16:
-      average: 0.0045950889587402
-      minimum: 0.0027492046356201
-      maximum: 0.0055320262908936
+      average: 0.0041960954666138
+      minimum: 0.0028250217437744
+      maximum: 0.0055480003356934
     p16_startup:
-      average: 0.006181812286377
-      minimum: 0.0037569999694824
-      maximum: 0.0073661804199219
+      average: 0.0056875705718994
+      minimum: 0.0040180683135986
+      maximum: 0.0070600509643555
     pin16:
-      average: 0.0015413045883179
-      minimum: 0.00095701217651367
-      maximum: 0.0019071102142334
+      average: 0.0014570951461792
+      minimum: 0.00093197822570801
+      maximum: 0.0019569396972656
     pin16_startup:
-      average: 0.003053092956543
-      minimum: 0.0019140243530273
-      maximum: 0.0034627914428711
+      average: 0.0026741743087769
+      minimum: 0.0019268989562988
+      maximum: 0.0035369396209717
     z26:
       average: 0
       minimum: 0
@@ -102,13 +102,13 @@ results:
       maximum: 0
   auryn.reflection.transient:
     f06:
-      average: 0.36893374919891
-      minimum: 0.21412491798401
-      maximum: 0.41106796264648
+      average: 0.32594680786133
+      minimum: 0.19200491905212
+      maximum: 0.41179585456848
     f06_startup:
-      average: 0.32793488502502
-      minimum: 0.19902682304382
-      maximum: 0.41921997070312
+      average: 0.31349873542786
+      minimum: 0.19686603546143
+      maximum: 0.43104410171509
     fin06:
       average: 0
       minimum: 0
@@ -151,37 +151,37 @@ results:
       maximum: 0
   dice.configured.singleton:
     f06:
-      average: 0.00054159164428711
-      minimum: 0.0004119873046875
-      maximum: 0.00069808959960938
+      average: 0.00064582824707031
+      minimum: 0.00042009353637695
+      maximum: 0.00089097023010254
     f06_startup:
-      average: 0.0017585039138794
-      minimum: 0.0014510154724121
-      maximum: 0.0023698806762695
+      average: 0.0020230531692505
+      minimum: 0.0019140243530273
+      maximum: 0.0023648738861084
     fin06:
-      average: 0.0006763219833374
-      minimum: 0.00060820579528809
-      maximum: 0.0007469654083252
+      average: 0.00057668685913086
+      minimum: 0.00044083595275879
+      maximum: 0.00070595741271973
     fin06_startup:
-      average: 0.001990818977356
-      minimum: 0.0018579959869385
-      maximum: 0.0023350715637207
+      average: 0.0015861511230469
+      minimum: 0.00093698501586914
+      maximum: 0.0025010108947754
     p16:
-      average: 0.00076253414154053
-      minimum: 0.0004420280456543
-      maximum: 0.00091910362243652
+      average: 0.00072779655456543
+      minimum: 0.00045490264892578
+      maximum: 0.00092101097106934
     p16_startup:
-      average: 0.0020399570465088
-      minimum: 0.0012698173522949
-      maximum: 0.0029308795928955
+      average: 0.0018589019775391
+      minimum: 0.0012919902801514
+      maximum: 0.0025739669799805
     pin16:
-      average: 0.00076391696929932
-      minimum: 0.00044107437133789
-      maximum: 0.00096797943115234
+      average: 0.00084757804870605
+      minimum: 0.00046300888061523
+      maximum: 0.0010237693786621
     pin16_startup:
-      average: 0.0023362159729004
-      minimum: 0.0012938976287842
-      maximum: 0.0033929347991943
+      average: 0.0019510984420776
+      minimum: 0.0014429092407227
+      maximum: 0.0025050640106201
     z26:
       average: 0
       minimum: 0
@@ -200,13 +200,13 @@ results:
       maximum: 0
   dice.reflection.transient:
     f06:
-      average: 0.065137243270874
-      minimum: 0.058610916137695
-      maximum: 0.071095943450928
+      average: 0.044035506248474
+      minimum: 0.035100936889648
+      maximum: 0.052587032318115
     f06_startup:
-      average: 0.062261319160461
-      minimum: 0.054173946380615
-      maximum: 0.070959091186523
+      average: 0.038631272315979
+      minimum: 0.036309957504272
+      maximum: 0.041527986526489
     fin06:
       average: 0
       minimum: 0
@@ -216,13 +216,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 8.4565901279449
-      minimum: 4.9087331295013
-      maximum: 10.082941055298
+      average: 7.6217636585236
+      minimum: 5.2401189804077
+      maximum: 10.118896007538
     p16_startup:
-      average: 8.9395855903625
-      minimum: 5.223709821701
-      maximum: 10.168376922607
+      average: 6.5870759487152
+      minimum: 5.0986320972443
+      maximum: 10.203949928284
     pin16:
       average: 0
       minimum: 0
@@ -249,13 +249,13 @@ results:
       maximum: 0
   laminas-servicemanager.reflection.singleton:
     f06:
-      average: 0.0004655122756958
-      minimum: 0.00038814544677734
-      maximum: 0.00058913230895996
+      average: 0.00085558891296387
+      minimum: 0.0007331371307373
+      maximum: 0.0011489391326904
     f06_startup:
-      average: 0.00049705505371094
-      minimum: 0.00039792060852051
-      maximum: 0.0012161731719971
+      average: 0.00052807331085205
+      minimum: 0.00041604042053223
+      maximum: 0.0013630390167236
     fin06:
       average: 0
       minimum: 0
@@ -265,13 +265,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 0.00039305686950684
-      minimum: 0.00037479400634766
-      maximum: 0.0004730224609375
+      average: 0.00041344165802002
+      minimum: 0.00039482116699219
+      maximum: 0.00049996376037598
     p16_startup:
-      average: 0.0010068655014038
-      minimum: 0.00085902214050293
-      maximum: 0.0021238327026367
+      average: 0.00079283714294434
+      minimum: 0.00065302848815918
+      maximum: 0.0017290115356445
     pin16:
       average: 0
       minimum: 0
@@ -281,13 +281,13 @@ results:
       minimum: 0
       maximum: 0
     z26:
-      average: 0.00084149837493896
-      minimum: 0.00078487396240234
-      maximum: 0.001035213470459
+      average: 0.00042932033538818
+      minimum: 0.00039100646972656
+      maximum: 0.00065708160400391
     z26_startup:
-      average: 0.00093538761138916
-      minimum: 0.00080394744873047
-      maximum: 0.0018250942230225
+      average: 0.00058732032775879
+      minimum: 0.00050210952758789
+      maximum: 0.0012819766998291
     zin26:
       average: 0
       minimum: 0
@@ -298,21 +298,21 @@ results:
       maximum: 0
   laravel.configured.transient:
     f06:
-      average: 0.35068616867065
-      minimum: 0.20111489295959
-      maximum: 0.41377019882202
+      average: 0.34112994670868
+      minimum: 0.2472128868103
+      maximum: 0.40478587150574
     f06_startup:
-      average: 0.36549980640411
-      minimum: 0.27534079551697
-      maximum: 0.41608905792236
+      average: 0.32185187339783
+      minimum: 0.19282007217407
+      maximum: 0.40090894699097
     fin06:
-      average: 0.29888899326324
-      minimum: 0.1883327960968
-      maximum: 0.39235901832581
+      average: 0.3053866147995
+      minimum: 0.22812104225159
+      maximum: 0.37737894058228
     fin06_startup:
-      average: 0.32361931800842
-      minimum: 0.17964911460876
-      maximum: 0.41804099082947
+      average: 0.2588907957077
+      minimum: 0.17272090911865
+      maximum: 0.36358213424683
     p16:
       average: 0
       minimum: 0
@@ -347,13 +347,13 @@ results:
       maximum: 0
   laravel.reflection.singleton:
     f06:
-      average: 0.0035952806472778
-      minimum: 0.0034289360046387
-      maximum: 0.0038940906524658
+      average: 0.0028463125228882
+      minimum: 0.0018301010131836
+      maximum: 0.0038368701934814
     f06_startup:
-      average: 0.0034034967422485
-      minimum: 0.0027267932891846
-      maximum: 0.0052309036254883
+      average: 0.0021353721618652
+      minimum: 0.0016920566558838
+      maximum: 0.0032658576965332
     fin06:
       average: 0
       minimum: 0
@@ -363,13 +363,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 0.0028411865234375
-      minimum: 0.0018889904022217
-      maximum: 0.0039629936218262
+      average: 0.0028350830078125
+      minimum: 0.0020270347595215
+      maximum: 0.0041749477386475
     p16_startup:
-      average: 0.0045243978500366
-      minimum: 0.0027749538421631
-      maximum: 0.0077879428863525
+      average: 0.0044187068939209
+      minimum: 0.0031230449676514
+      maximum: 0.0053861141204834
     pin16:
       average: 0
       minimum: 0
@@ -396,13 +396,13 @@ results:
       maximum: 0
   laravel.reflection.transient:
     f06:
-      average: 0.54569334983826
-      minimum: 0.49548006057739
-      maximum: 0.59147500991821
+      average: 0.52807064056396
+      minimum: 0.46242594718933
+      maximum: 0.59385991096497
     f06_startup:
-      average: 0.61247982978821
-      minimum: 0.58533406257629
-      maximum: 0.82215285301208
+      average: 0.40556185245514
+      minimum: 0.35100293159485
+      maximum: 0.46081495285034
     fin06:
       average: 0
       minimum: 0
@@ -412,13 +412,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 75.886352968216
-      minimum: 39.591372966766
-      maximum: 84.477833032608
+      average: 64.278829169273
+      minimum: 49.922506809235
+      maximum: 83.061686992645
     p16_startup:
-      average: 62.303796124458
-      minimum: 38.843889951706
-      maximum: 83.445163011551
+      average: 69.62341811657
+      minimum: 63.406144857407
+      maximum: 83.26405787468
     pin16:
       average: 0
       minimum: 0
@@ -445,21 +445,21 @@ results:
       maximum: 0
   league.configured.transient:
     f06:
-      average: 0.94938158988953
-      minimum: 0.58238410949707
-      maximum: 1.1624639034271
+      average: 0.87154161930084
+      minimum: 0.57612490653992
+      maximum: 1.192214012146
     f06_startup:
-      average: 1.0556586027145
-      minimum: 0.60531902313232
-      maximum: 1.2024149894714
+      average: 0.98500120639801
+      minimum: 0.75800395011902
+      maximum: 1.2066769599915
     fin06:
-      average: 7.862366104126
-      minimum: 4.563136100769
-      maximum: 9.3757679462433
+      average: 7.3926823616028
+      minimum: 4.8288238048553
+      maximum: 9.5753839015961
     fin06_startup:
-      average: 7.6903495788574
-      minimum: 4.5795419216156
-      maximum: 9.7171499729156
+      average: 7.3920594930649
+      minimum: 4.5963439941406
+      maximum: 9.7573480606079
     p16:
       average: 0
       minimum: 0
@@ -494,13 +494,13 @@ results:
       maximum: 0
   league.reflection.transient:
     f06:
-      average: 0.65175547599792
-      minimum: 0.53232502937317
-      maximum: 0.72491097450256
+      average: 0.56988658905029
+      minimum: 0.37918591499329
+      maximum: 0.73176002502441
     f06_startup:
-      average: 0.60325555801392
-      minimum: 0.36915683746338
-      maximum: 0.72065877914429
+      average: 0.53211233615875
+      minimum: 0.37821888923645
+      maximum: 0.72262001037598
     fin06:
       average: 0
       minimum: 0
@@ -543,86 +543,86 @@ results:
       maximum: 0
   nette-di.compiled.singleton:
     f06:
-      average: 0.0034696578979492
-      minimum: 0.0033888816833496
-      maximum: 0.003878116607666
+      average: 0.0016500234603882
+      minimum: 0.0015969276428223
+      maximum: 0.0019419193267822
     f06_startup:
-      average: 0.0016112804412842
-      minimum: 0.001561164855957
-      maximum: 0.001863956451416
+      average: 0.0016013860702515
+      minimum: 0.0015468597412109
+      maximum: 0.0018899440765381
     fin06:
-      average: 0.0038338184356689
-      minimum: 0.0037610530853271
-      maximum: 0.0042121410369873
+      average: 0.0028178930282593
+      minimum: 0.0027399063110352
+      maximum: 0.0031759738922119
     fin06_startup:
-      average: 0.0020798206329346
-      minimum: 0.0020239353179932
-      maximum: 0.0024209022521973
+      average: 0.0028913259506226
+      minimum: 0.0028038024902344
+      maximum: 0.003277063369751
     p16:
-      average: 0.0026750326156616
-      minimum: 0.0024499893188477
-      maximum: 0.0031840801239014
+      average: 0.0034358978271484
+      minimum: 0.0033309459686279
+      maximum: 0.003957986831665
     p16_startup:
-      average: 0.0035335779190063
-      minimum: 0.0034129619598389
-      maximum: 0.0044119358062744
+      average: 0.0036719799041748
+      minimum: 0.0034189224243164
+      maximum: 0.0049960613250732
     pin16:
-      average: 0.0038825988769531
-      minimum: 0.003770112991333
-      maximum: 0.0043928623199463
+      average: 0.0019546985626221
+      minimum: 0.0018799304962158
+      maximum: 0.0022690296173096
     pin16_startup:
-      average: 0.0018944501876831
-      minimum: 0.0018458366394043
-      maximum: 0.0022017955780029
+      average: 0.0023624181747437
+      minimum: 0.0022950172424316
+      maximum: 0.0027799606323242
     z26:
-      average: 0.0025609970092773
-      minimum: 0.0024299621582031
-      maximum: 0.0031521320343018
+      average: 0.0020898103713989
+      minimum: 0.0020010471343994
+      maximum: 0.0023810863494873
     z26_startup:
-      average: 0.0028754711151123
-      minimum: 0.0028109550476074
-      maximum: 0.0032498836517334
+      average: 0.0016471862792969
+      minimum: 0.0015950202941895
+      maximum: 0.0019609928131104
     zin26:
-      average: 0.0032225847244263
-      minimum: 0.0031390190124512
-      maximum: 0.0035979747772217
+      average: 0.0040094375610352
+      minimum: 0.0039191246032715
+      maximum: 0.0045380592346191
     zin26_startup:
-      average: 0.0021534204483032
-      minimum: 0.0019218921661377
-      maximum: 0.0033009052276611
+      average: 0.0028819799423218
+      minimum: 0.0028080940246582
+      maximum: 0.0032830238342285
   phalcon.configured.singleton:
     f06:
-      average: 0.0031863451004028
-      minimum: 0.0030741691589355
-      maximum: 0.0033400058746338
+      average: 0.0016319274902344
+      minimum: 0.0014619827270508
+      maximum: 0.0017960071563721
     f06_startup:
-      average: 0.0033454179763794
-      minimum: 0.0032620429992676
-      maximum: 0.0034458637237549
+      average: 0.0024179220199585
+      minimum: 0.0018990039825439
+      maximum: 0.0029120445251465
     fin06:
-      average: 0.0023372650146484
-      minimum: 0.0014071464538574
-      maximum: 0.0030698776245117
+      average: 0.0015341281890869
+      minimum: 0.0012221336364746
+      maximum: 0.00189208984375
     fin06_startup:
-      average: 0.0024168014526367
-      minimum: 0.0014829635620117
-      maximum: 0.0033321380615234
+      average: 0.0015750169754028
+      minimum: 0.0012052059173584
+      maximum: 0.0020051002502441
     p16:
-      average: 0.0024670600891113
-      minimum: 0.0013089179992676
-      maximum: 0.0032079219818115
+      average: 0.0021628141403198
+      minimum: 0.0012969970703125
+      maximum: 0.0035128593444824
     p16_startup:
-      average: 0.0029134035110474
-      minimum: 0.0014960765838623
-      maximum: 0.0039570331573486
+      average: 0.0024394989013672
+      minimum: 0.0014288425445557
+      maximum: 0.002997875213623
     pin16:
-      average: 0.0025935888290405
-      minimum: 0.0015218257904053
-      maximum: 0.0030879974365234
+      average: 0.0024352550506592
+      minimum: 0.0012168884277344
+      maximum: 0.0034098625183105
     pin16_startup:
-      average: 0.0029391050338745
-      minimum: 0.0016050338745117
-      maximum: 0.0035190582275391
+      average: 0.002201247215271
+      minimum: 0.001655101776123
+      maximum: 0.002938985824585
     z26:
       average: 0
       minimum: 0
@@ -641,21 +641,21 @@ results:
       maximum: 0
   phalcon.configured.transient:
     f06:
-      average: 0.20216040611267
-      minimum: 0.14954113960266
-      maximum: 0.25740194320679
+      average: 0.15517489910126
+      minimum: 0.10748100280762
+      maximum: 0.21148991584778
     f06_startup:
-      average: 0.18383197784424
-      minimum: 0.12561297416687
-      maximum: 0.25853586196899
+      average: 0.15454955101013
+      minimum: 0.11494708061218
+      maximum: 0.20740795135498
     fin06:
-      average: 0.24665832519531
-      minimum: 0.23226499557495
-      maximum: 0.26344799995422
+      average: 0.1557689666748
+      minimum: 0.11572694778442
+      maximum: 0.21323704719543
     fin06_startup:
-      average: 0.19904637336731
-      minimum: 0.12845921516418
-      maximum: 0.24838900566101
+      average: 0.16616523265839
+      minimum: 0.11428308486938
+      maximum: 0.21067595481873
     p16:
       average: 0
       minimum: 0
@@ -690,13 +690,13 @@ results:
       maximum: 0
   php-baseline:
     f06:
-      average: 0.00055601596832275
-      minimum: 0.00043296813964844
-      maximum: 0.00069808959960938
+      average: 0.00055503845214844
+      minimum: 0.00048208236694336
+      maximum: 0.00062704086303711
     f06_startup:
-      average: 0.00054538249969482
-      minimum: 0.00039505958557129
-      maximum: 0.00073099136352539
+      average: 0.00052838325500488
+      minimum: 0.00045204162597656
+      maximum: 0.00062298774719238
     fin06:
       average: 0
       minimum: 0
@@ -706,13 +706,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 0.00059435367584229
-      minimum: 0.00029301643371582
-      maximum: 0.00077605247497559
+      average: 0.00046961307525635
+      minimum: 0.0002901554107666
+      maximum: 0.00078082084655762
     p16_startup:
-      average: 0.00054450035095215
-      minimum: 0.00029206275939941
-      maximum: 0.00076198577880859
+      average: 0.00044286251068115
+      minimum: 0.00029802322387695
+      maximum: 0.0007789134979248
     pin16:
       average: 0
       minimum: 0
@@ -739,13 +739,13 @@ results:
       maximum: 0
   php-di.reflection.singleton:
     f06:
-      average: 0.00041279792785645
-      minimum: 0.0003819465637207
-      maximum: 0.00060606002807617
+      average: 0.0006704568862915
+      minimum: 0.00062298774719238
+      maximum: 0.00097417831420898
     f06_startup:
-      average: 0.0011732339859009
-      minimum: 0.00087690353393555
-      maximum: 0.0035271644592285
+      average: 0.00064995288848877
+      minimum: 0.00045299530029297
+      maximum: 0.001884937286377
     fin06:
       average: 0
       minimum: 0
@@ -755,13 +755,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 0.00048267841339111
-      minimum: 0.0003969669342041
-      maximum: 0.00065898895263672
+      average: 0.00086894035339355
+      minimum: 0.00078892707824707
+      maximum: 0.0012800693511963
     p16_startup:
-      average: 0.001193380355835
-      minimum: 0.00091791152954102
-      maximum: 0.0035278797149658
+      average: 0.0012445211410522
+      minimum: 0.00089383125305176
+      maximum: 0.0034430027008057
     pin16:
       average: 0
       minimum: 0
@@ -771,13 +771,13 @@ results:
       minimum: 0
       maximum: 0
     z26:
-      average: 0.00042610168457031
-      minimum: 0.00038480758666992
-      maximum: 0.00070595741271973
+      average: 0.00045607089996338
+      minimum: 0.00041103363037109
+      maximum: 0.00074481964111328
     z26_startup:
-      average: 0.0012880325317383
-      minimum: 0.0010001659393311
-      maximum: 0.0035569667816162
+      average: 0.001366925239563
+      minimum: 0.00099492073059082
+      maximum: 0.0036790370941162
     zin26:
       average: 0
       minimum: 0
@@ -788,86 +788,86 @@ results:
       maximum: 0
   pimple.configured.singleton:
     f06:
-      average: 0.00067265033721924
-      minimum: 0.00066494941711426
-      maximum: 0.00069403648376465
+      average: 0.00065162181854248
+      minimum: 0.00062298774719238
+      maximum: 0.00070595741271973
     f06_startup:
-      average: 0.00073411464691162
-      minimum: 0.00068902969360352
-      maximum: 0.00088381767272949
+      average: 0.0007793664932251
+      minimum: 0.00075387954711914
+      maximum: 0.0009009838104248
     fin06:
-      average: 0.00096361637115479
-      minimum: 0.00095701217651367
-      maximum: 0.00096893310546875
+      average: 0.00098612308502197
+      minimum: 0.00096988677978516
+      maximum: 0.0010030269622803
     fin06_startup:
-      average: 0.0014033555984497
-      minimum: 0.0013458728790283
-      maximum: 0.0016140937805176
+      average: 0.00088598728179932
+      minimum: 0.00077700614929199
+      maximum: 0.0012831687927246
     p16:
-      average: 0.0013021469116211
-      minimum: 0.0012631416320801
-      maximum: 0.0013501644134521
+      average: 0.0010888814926147
+      minimum: 0.0010008811950684
+      maximum: 0.0014228820800781
     p16_startup:
-      average: 0.00071883201599121
-      minimum: 0.00068402290344238
-      maximum: 0.0009160041809082
+      average: 0.0011001586914062
+      minimum: 0.0010600090026855
+      maximum: 0.0013070106506348
     pin16:
-      average: 0.0013283967971802
-      minimum: 0.0012459754943848
-      maximum: 0.0018949508666992
+      average: 0.0010035753250122
+      minimum: 0.00098490715026855
+      maximum: 0.0010139942169189
     pin16_startup:
-      average: 0.0014100790023804
-      minimum: 0.0013430118560791
-      maximum: 0.0016388893127441
+      average: 0.0010740041732788
+      minimum: 0.0010318756103516
+      maximum: 0.0013020038604736
     z26:
-      average: 0.0012606859207153
-      minimum: 0.0012388229370117
-      maximum: 0.001288890838623
+      average: 0.00062754154205322
+      minimum: 0.00060391426086426
+      maximum: 0.00064992904663086
     z26_startup:
-      average: 0.0014518737792969
-      minimum: 0.0013511180877686
-      maximum: 0.001708984375
+      average: 0.0015426635742187
+      minimum: 0.0013458728790283
+      maximum: 0.0020759105682373
     zin26:
-      average: 0.0012903451919556
-      minimum: 0.0012660026550293
-      maximum: 0.0013890266418457
+      average: 0.00073590278625488
+      minimum: 0.00070810317993164
+      maximum: 0.00076389312744141
     zin26_startup:
-      average: 0.0010881185531616
-      minimum: 0.0010480880737305
-      maximum: 0.0012860298156738
+      average: 0.001387095451355
+      minimum: 0.0013329982757568
+      maximum: 0.0016109943389893
   pimple.configured.transient:
     f06:
-      average: 0.076724672317505
-      minimum: 0.050034999847412
-      maximum: 0.10188603401184
+      average: 0.07837188243866
+      minimum: 0.054432153701782
+      maximum: 0.10391092300415
     f06_startup:
-      average: 0.10075662136078
-      minimum: 0.099817991256714
-      maximum: 0.10384607315063
+      average: 0.08415675163269
+      minimum: 0.063237190246582
+      maximum: 0.10602283477783
     fin06:
-      average: 0.062037634849548
-      minimum: 0.04964804649353
-      maximum: 0.074140071868896
+      average: 0.10184996128082
+      minimum: 0.10050415992737
+      maximum: 0.10315012931824
     fin06_startup:
-      average: 0.074052619934082
-      minimum: 0.073122978210449
-      maximum: 0.076220989227295
+      average: 0.076507997512817
+      minimum: 0.074869871139526
+      maximum: 0.079231977462769
     p16:
-      average: 12.081754493713
-      minimum: 7.158303976059
-      maximum: 14.288032054901
+      average: 10.955854225159
+      minimum: 7.8360280990601
+      maximum: 14.571804046631
     p16_startup:
-      average: 12.809895467758
-      minimum: 7.0237929821014
-      maximum: 14.379172801971
+      average: 10.964193892479
+      minimum: 7.2132279872894
+      maximum: 14.231952905655
     pin16:
-      average: 11.86749818325
-      minimum: 6.9323709011078
-      maximum: 14.300752162933
+      average: 11.643367576599
+      minimum: 8.7440240383148
+      maximum: 14.325106859207
     pin16_startup:
-      average: 11.529952692986
-      minimum: 7.4406139850616
-      maximum: 14.336382865906
+      average: 11.826220011711
+      minimum: 7.6796028614044
+      maximum: 14.859983205795
     z26:
       average: 0
       minimum: 0
@@ -886,111 +886,111 @@ results:
       maximum: 0
   quickly.compiled.singleton:
     f06:
-      average: 0.00083019733428955
-      minimum: 0.00079798698425293
-      maximum: 0.00087308883666992
+      average: 0.00041084289550781
+      minimum: 0.00039792060852051
+      maximum: 0.00045299530029297
     f06_startup:
-      average: 0.00084412097930908
-      minimum: 0.00076818466186523
-      maximum: 0.0010039806365967
+      average: 0.00086338520050049
+      minimum: 0.00078797340393066
+      maximum: 0.0010221004486084
     fin06:
-      average: 0.00083339214324951
-      minimum: 0.00078701972961426
-      maximum: 0.00087785720825195
+      average: 0.00085251331329346
+      minimum: 0.00078320503234863
+      maximum: 0.0010929107666016
     fin06_startup:
-      average: 0.00039172172546387
-      minimum: 0.00037693977355957
-      maximum: 0.00042009353637695
+      average: 0.00037591457366943
+      minimum: 0.00036001205444336
+      maximum: 0.00039982795715332
     p16:
-      average: 0.00082700252532959
-      minimum: 0.00079607963562012
-      maximum: 0.00094103813171387
+      average: 0.00041701793670654
+      minimum: 0.00039505958557129
+      maximum: 0.00045084953308105
     p16_startup:
-      average: 0.00055227279663086
-      minimum: 0.00051593780517578
-      maximum: 0.00062298774719238
-    pin16:
-      average: 0.00040781497955322
-      minimum: 0.00039005279541016
-      maximum: 0.00047492980957031
-    pin16_startup:
-      average: 0.00083279609680176
-      minimum: 0.00079894065856934
-      maximum: 0.00089907646179199
-    z26:
-      average: 0.00084571838378906
+      average: 0.00092339515686035
       minimum: 0.00081300735473633
-      maximum: 0.00094294548034668
+      maximum: 0.0011270046234131
+    pin16:
+      average: 0.00039570331573486
+      minimum: 0.00037813186645508
+      maximum: 0.00045204162597656
+    pin16_startup:
+      average: 0.00042119026184082
+      minimum: 0.00040507316589355
+      maximum: 0.00046586990356445
+    z26:
+      average: 0.00042166709899902
+      minimum: 0.00039482116699219
+      maximum: 0.00049591064453125
     z26_startup:
-      average: 0.00036993026733398
-      minimum: 0.00035309791564941
-      maximum: 0.0004420280456543
+      average: 0.00042059421539307
+      minimum: 0.00039982795715332
+      maximum: 0.00048208236694336
     zin26:
-      average: 0.0008234977722168
-      minimum: 0.00078988075256348
-      maximum: 0.00091099739074707
+      average: 0.00039236545562744
+      minimum: 0.00037503242492676
+      maximum: 0.00046300888061523
     zin26_startup:
-      average: 0.00090711116790771
-      minimum: 0.00086712837219238
-      maximum: 0.0010380744934082
+      average: 0.00039455890655518
+      minimum: 0.00037407875061035
+      maximum: 0.00046586990356445
   quickly.configured.singleton:
     f06:
-      average: 0.001360821723938
-      minimum: 0.0013470649719238
-      maximum: 0.0013749599456787
+      average: 0.001308798789978
+      minimum: 0.0012857913970947
+      maximum: 0.0013320446014404
     f06_startup:
-      average: 0.0021856307983398
-      minimum: 0.0020239353179932
-      maximum: 0.0031580924987793
+      average: 0.0012365818023682
+      minimum: 0.0011110305786133
+      maximum: 0.0019760131835938
     fin06:
-      average: 0.0029841899871826
-      minimum: 0.00295090675354
-      maximum: 0.0030050277709961
+      average: 0.0033731937408447
+      minimum: 0.0030920505523682
+      maximum: 0.0047249794006348
     fin06_startup:
-      average: 0.0048053026199341
-      minimum: 0.0045912265777588
-      maximum: 0.0057129859924316
+      average: 0.0048657655715942
+      minimum: 0.0045318603515625
+      maximum: 0.006173849105835
     p16:
-      average: 0.00070698261260986
-      minimum: 0.0006871223449707
-      maximum: 0.00074291229248047
+      average: 0.0011101007461548
+      minimum: 0.0010299682617188
+      maximum: 0.0014169216156006
     p16_startup:
-      average: 0.0022168636322021
-      minimum: 0.0020568370819092
-      maximum: 0.0031659603118896
+      average: 0.0012346744537354
+      minimum: 0.0011358261108398
+      maximum: 0.0018401145935059
     pin16:
-      average: 0.0020457983016968
-      minimum: 0.0020170211791992
-      maximum: 0.0021369457244873
+      average: 0.0038633346557617
+      minimum: 0.0038118362426758
+      maximum: 0.0039091110229492
     pin16_startup:
-      average: 0.0023339748382568
-      minimum: 0.0022270679473877
-      maximum: 0.0029480457305908
+      average: 0.002431058883667
+      minimum: 0.0023109912872314
+      maximum: 0.0030968189239502
     z26:
-      average: 0.0013613224029541
-      minimum: 0.0013141632080078
-      maximum: 0.0014729499816895
+      average: 0.001322603225708
+      minimum: 0.0012919902801514
+      maximum: 0.0014369487762451
     z26_startup:
-      average: 0.0023388147354126
-      minimum: 0.0020918846130371
-      maximum: 0.0032329559326172
+      average: 0.0017556667327881
+      minimum: 0.0016129016876221
+      maximum: 0.0025269985198975
     zin26:
-      average: 0.0037885904312134
-      minimum: 0.0037550926208496
-      maximum: 0.0038270950317383
+      average: 0.0023345947265625
+      minimum: 0.0023119449615479
+      maximum: 0.0024380683898926
     zin26_startup:
-      average: 0.0046972513198853
-      minimum: 0.0045459270477295
-      maximum: 0.0056211948394775
+      average: 0.0027474880218506
+      minimum: 0.0024678707122803
+      maximum: 0.0037910938262939
   quickly.reflection.singleton:
     f06:
-      average: 0.00067040920257568
-      minimum: 0.00065207481384277
-      maximum: 0.00075793266296387
+      average: 0.0013357639312744
+      minimum: 0.0013039112091064
+      maximum: 0.0014588832855225
     f06_startup:
-      average: 0.0015032768249512
-      minimum: 0.0013570785522461
-      maximum: 0.0024619102478027
+      average: 0.00080888271331787
+      minimum: 0.00071001052856445
+      maximum: 0.0013220310211182
     fin06:
       average: 0
       minimum: 0
@@ -1000,13 +1000,13 @@ results:
       minimum: 0
       maximum: 0
     p16:
-      average: 0.0014916896820068
-      minimum: 0.0013527870178223
-      maximum: 0.0021481513977051
+      average: 0.0010553121566772
+      minimum: 0.0010249614715576
+      maximum: 0.0012152194976807
     p16_startup:
-      average: 0.0015576124191284
-      minimum: 0.0014281272888184
-      maximum: 0.0024418830871582
+      average: 0.00080876350402832
+      minimum: 0.0007331371307373
+      maximum: 0.0013480186462402
     pin16:
       average: 0
       minimum: 0
@@ -1016,13 +1016,13 @@ results:
       minimum: 0
       maximum: 0
     z26:
-      average: 0.0013738632202148
-      minimum: 0.0013248920440674
-      maximum: 0.0016751289367676
+      average: 0.0007392406463623
+      minimum: 0.00069499015808105
+      maximum: 0.00092005729675293
     z26_startup:
-      average: 0.0017086744308472
-      minimum: 0.0014688968658447
-      maximum: 0.0025308132171631
+      average: 0.0013116121292114
+      minimum: 0.0011608600616455
+      maximum: 0.0020849704742432
     zin26:
       average: 0
       minimum: 0
@@ -1033,21 +1033,21 @@ results:
       maximum: 0
   ray-di.compiled.transient:
     f06:
-      average: 2.4192618131638
-      minimum: 1.1858060359955
-      maximum: 3.1805160045624
+      average: 2.2717888355255
+      minimum: 1.1372311115265
+      maximum: 3.156357049942
     f06_startup:
-      average: 2.7189693212509
-      minimum: 1.0943019390106
-      maximum: 3.1852989196777
+      average: 2.1202620029449
+      minimum: 1.1241009235382
+      maximum: 3.516401052475
     fin06:
-      average: 2.6311536312103
-      minimum: 1.3003258705139
-      maximum: 3.2032940387726
+      average: 2.5621073246002
+      minimum: 1.1398401260376
+      maximum: 3.2291970252991
     fin06_startup:
-      average: 2.6349943876266
-      minimum: 1.5485301017761
-      maximum: 3.2918591499329
+      average: 2.3712209939957
+      minimum: 1.1511278152466
+      maximum: 3.2500228881836
     p16:
       average: 0
       minimum: 0
@@ -1082,13 +1082,13 @@ results:
       maximum: 0
   ray-di.reflection.transient:
     f06:
-      average: 0.24496366977692
-      minimum: 0.14854216575623
-      maximum: 0.29208707809448
+      average: 0.20748000144958
+      minimum: 0.14476203918457
+      maximum: 0.29091215133667
     f06_startup:
-      average: 0.26482832431793
-      minimum: 0.15204691886902
-      maximum: 0.3013219833374
+      average: 0.21679928302765
+      minimum: 0.15120983123779
+      maximum: 0.29411888122559
     fin06:
       average: 0
       minimum: 0
@@ -1131,197 +1131,197 @@ results:
       maximum: 0
   symfony.compiled.singleton:
     f06:
-      average: 0.00080661773681641
-      minimum: 0.00077009201049805
-      maximum: 0.00085592269897461
+      average: 0.00060131549835205
+      minimum: 0.00058603286743164
+      maximum: 0.00061297416687012
     f06_startup:
-      average: 0.00081899166107178
-      minimum: 0.00078392028808594
-      maximum: 0.00085902214050293
+      average: 0.00039808750152588
+      minimum: 0.00036001205444336
+      maximum: 0.00042200088500977
     fin06:
-      average: 0.00036885738372803
-      minimum: 0.00035405158996582
-      maximum: 0.00038599967956543
+      average: 0.00084242820739746
+      minimum: 0.00075387954711914
+      maximum: 0.001133918762207
     fin06_startup:
-      average: 0.00081844329833984
-      minimum: 0.00079083442687988
-      maximum: 0.00085282325744629
+      average: 0.00059969425201416
+      minimum: 0.00057697296142578
+      maximum: 0.0006258487701416
     p16:
-      average: 0.00090236663818359
-      minimum: 0.00078606605529785
-      maximum: 0.0012578964233398
+      average: 0.00075979232788086
+      minimum: 0.00074291229248047
+      maximum: 0.00080704689025879
     p16_startup:
-      average: 0.00080420970916748
-      minimum: 0.00078392028808594
-      maximum: 0.0008549690246582
+      average: 0.00059032440185547
+      minimum: 0.00056290626525879
+      maximum: 0.00061798095703125
     pin16:
-      average: 0.00079212188720703
-      minimum: 0.00077295303344727
-      maximum: 0.00082683563232422
+      average: 0.00083615779876709
+      minimum: 0.00081205368041992
+      maximum: 0.00088715553283691
     pin16_startup:
-      average: 0.00060110092163086
-      minimum: 0.00058102607727051
-      maximum: 0.00063109397888184
+      average: 0.0004133939743042
+      minimum: 0.00039815902709961
+      maximum: 0.00043892860412598
     z26:
-      average: 0.00088965892791748
-      minimum: 0.00077319145202637
-      maximum: 0.0013089179992676
+      average: 0.00093097686767578
+      minimum: 0.0007929801940918
+      maximum: 0.0012040138244629
     z26_startup:
-      average: 0.00041460990905762
-      minimum: 0.00039887428283691
-      maximum: 0.00047588348388672
+      average: 0.00059895515441895
+      minimum: 0.00057697296142578
+      maximum: 0.0006558895111084
     zin26:
-      average: 0.00055229663848877
-      minimum: 0.00051498413085938
-      maximum: 0.0006110668182373
+      average: 0.00082633495330811
+      minimum: 0.00075721740722656
+      maximum: 0.0010290145874023
     zin26_startup:
-      average: 0.00090560913085938
-      minimum: 0.00077700614929199
-      maximum: 0.0012681484222412
+      average: 0.00044600963592529
+      minimum: 0.00041007995605469
+      maximum: 0.00049710273742676
   yiisoft-di.configured.singleton:
     f06:
-      average: 0.00085971355438232
-      minimum: 0.00081300735473633
-      maximum: 0.0011489391326904
+      average: 0.00067009925842285
+      minimum: 0.00059294700622559
+      maximum: 0.00088596343994141
     f06_startup:
-      average: 0.00091586112976074
-      minimum: 0.00072789192199707
-      maximum: 0.002471923828125
+      average: 0.00066285133361816
+      minimum: 0.00042986869812012
+      maximum: 0.001945972442627
     fin06:
-      average: 0.0004561185836792
-      minimum: 0.00042104721069336
-      maximum: 0.00065088272094727
+      average: 0.00043826103210449
+      minimum: 0.00039815902709961
+      maximum: 0.0006260871887207
     fin06_startup:
-      average: 0.00063161849975586
-      minimum: 0.00047588348388672
-      maximum: 0.0019478797912598
+      average: 0.00057229995727539
+      minimum: 0.00040888786315918
+      maximum: 0.0017530918121338
     p16:
-      average: 0.00074467658996582
-      minimum: 0.00068807601928711
-      maximum: 0.0010671615600586
+      average: 0.00062770843505859
+      minimum: 0.00054502487182617
+      maximum: 0.00088715553283691
     p16_startup:
-      average: 0.00092742443084717
-      minimum: 0.0007169246673584
-      maximum: 0.0025680065155029
+      average: 0.00098319053649902
+      minimum: 0.00072598457336426
+      maximum: 0.0025279521942139
     pin16:
-      average: 0.00066230297088623
-      minimum: 0.00061702728271484
-      maximum: 0.00092387199401855
+      average: 0.00081560611724854
+      minimum: 0.00075292587280273
+      maximum: 0.0011749267578125
     pin16_startup:
-      average: 0.00062310695648193
-      minimum: 0.00041913986206055
-      maximum: 0.001708984375
+      average: 0.0013013362884521
+      minimum: 0.00092601776123047
+      maximum: 0.00341796875
     z26:
-      average: 0.00048301219940186
-      minimum: 0.00043106079101562
-      maximum: 0.00074505805969238
+      average: 0.00086605548858643
+      minimum: 0.00074911117553711
+      maximum: 0.0012848377227783
     z26_startup:
-      average: 0.00067715644836426
-      minimum: 0.00051498413085938
-      maximum: 0.0020139217376709
+      average: 0.00066936016082764
+      minimum: 0.00047492980957031
+      maximum: 0.0021629333496094
     zin26:
-      average: 0.00087461471557617
-      minimum: 0.00078606605529785
-      maximum: 0.0013461112976074
+      average: 0.0006528377532959
+      minimum: 0.00059413909912109
+      maximum: 0.0011119842529297
     zin26_startup:
-      average: 0.0012504100799561
-      minimum: 0.00099802017211914
-      maximum: 0.00331711769104
+      average: 0.00096261501312256
+      minimum: 0.00075221061706543
+      maximum: 0.0026171207427979
   yiisoft-di.reflection.singleton:
     f06:
-      average: 0.00066213607788086
-      minimum: 0.000579833984375
-      maximum: 0.0011169910430908
+      average: 0.000956130027771
+      minimum: 0.00073981285095215
+      maximum: 0.0013611316680908
     f06_startup:
-      average: 0.0010725021362305
-      minimum: 0.0008389949798584
-      maximum: 0.0030169486999512
+      average: 0.0010541915893555
+      minimum: 0.00079607963562012
+      maximum: 0.0030858516693115
     fin06:
-      average: 0.00073776245117188
-      minimum: 0.00059103965759277
-      maximum: 0.0011959075927734
+      average: 0.00041508674621582
+      minimum: 0.00035405158996582
+      maximum: 0.00079512596130371
     fin06_startup:
-      average: 0.001107120513916
-      minimum: 0.00085091590881348
-      maximum: 0.003201961517334
+      average: 0.0011658430099487
+      minimum: 0.0008080005645752
+      maximum: 0.0034379959106445
     p16:
-      average: 0.00087928771972656
-      minimum: 0.00078797340393066
-      maximum: 0.0015490055084229
+      average: 0.00065286159515381
+      minimum: 0.00058197975158691
+      maximum: 0.0011789798736572
     p16_startup:
-      average: 0.0011270523071289
-      minimum: 0.00089001655578613
-      maximum: 0.003148078918457
+      average: 0.0011147975921631
+      minimum: 0.00082182884216309
+      maximum: 0.0030910968780518
     pin16:
-      average: 0.0010088205337524
-      minimum: 0.00091814994812012
-      maximum: 0.0017859935760498
+      average: 0.00067555904388428
+      minimum: 0.00058984756469727
+      maximum: 0.0012609958648682
     pin16_startup:
-      average: 0.0011434078216553
-      minimum: 0.00089883804321289
-      maximum: 0.0032541751861572
+      average: 0.0011214017868042
+      minimum: 0.00086498260498047
+      maximum: 0.0032610893249512
     z26:
-      average: 0.00097599029541016
-      minimum: 0.00086593627929688
-      maximum: 0.0017540454864502
+      average: 0.0006394624710083
+      minimum: 0.0005488395690918
+      maximum: 0.001270055770874
     z26_startup:
-      average: 0.00089781284332275
-      minimum: 0.00070595741271973
-      maximum: 0.0024449825286865
+      average: 0.00057275295257568
+      minimum: 0.00042390823364258
+      maximum: 0.0018010139465332
     zin26:
-      average: 0.00092623233795166
-      minimum: 0.00079488754272461
-      maximum: 0.0018570423126221
+      average: 0.0006847620010376
+      minimum: 0.00059080123901367
+      maximum: 0.0013511180877686
     zin26_startup:
-      average: 0.0012478113174438
-      minimum: 0.00097203254699707
-      maximum: 0.0034759044647217
+      average: 0.0012612104415894
+      minimum: 0.00091719627380371
+      maximum: 0.0034260749816895
   zen.compiled.singleton:
     f06:
-      average: 0.00083451271057129
-      minimum: 0.00071215629577637
-      maximum: 0.0015740394592285
+      average: 0.00085828304290771
+      minimum: 0.00072598457336426
+      maximum: 0.001511812210083
     f06_startup:
-      average: 0.00055904388427734
-      minimum: 0.00041484832763672
-      maximum: 0.0016858577728271
+      average: 0.00079629421234131
+      minimum: 0.00059914588928223
+      maximum: 0.0023839473724365
     fin06:
-      average: 0.00043070316314697
-      minimum: 0.00037312507629395
-      maximum: 0.00084590911865234
+      average: 0.00093080997467041
+      minimum: 0.00075697898864746
+      maximum: 0.0015869140625
     fin06_startup:
-      average: 0.0010761976242065
-      minimum: 0.00083303451538086
-      maximum: 0.0030319690704346
+      average: 0.00081450939178467
+      minimum: 0.00060606002807617
+      maximum: 0.0024020671844482
     p16:
-      average: 0.00082998275756836
-      minimum: 0.00072908401489258
-      maximum: 0.0015308856964111
+      average: 0.00043845176696777
+      minimum: 0.00037789344787598
+      maximum: 0.00089192390441895
     p16_startup:
-      average: 0.00058534145355225
-      minimum: 0.00041818618774414
-      maximum: 0.0018641948699951
+      average: 0.0011109113693237
+      minimum: 0.00085592269897461
+      maximum: 0.0031309127807617
     pin16:
-      average: 0.00084853172302246
-      minimum: 0.00074219703674316
-      maximum: 0.0016219615936279
+      average: 0.00084266662597656
+      minimum: 0.00071501731872559
+      maximum: 0.0016200542449951
     pin16_startup:
-      average: 0.00057792663574219
-      minimum: 0.00041103363037109
-      maximum: 0.0017290115356445
+      average: 0.0012217998504639
+      minimum: 0.00089097023010254
+      maximum: 0.0036940574645996
     z26:
-      average: 0.0006843090057373
-      minimum: 0.0005650520324707
-      maximum: 0.001215934753418
+      average: 0.00052969455718994
+      minimum: 0.00039386749267578
+      maximum: 0.00095820426940918
     z26_startup:
-      average: 0.001151704788208
-      minimum: 0.00089907646179199
-      maximum: 0.0031509399414062
+      average: 0.00061590671539307
+      minimum: 0.00044703483581543
+      maximum: 0.0018620491027832
     zin26:
-      average: 0.00064873695373535
+      average: 0.00071368217468262
       minimum: 0.00056886672973633
-      maximum: 0.0012900829315186
+      maximum: 0.0012660026550293
     zin26_startup:
-      average: 0.0011782646179199
-      minimum: 0.00093507766723633
-      maximum: 0.0031588077545166
+      average: 0.00062189102172852
+      minimum: 0.00047993659973145
+      maximum: 0.0017430782318115
